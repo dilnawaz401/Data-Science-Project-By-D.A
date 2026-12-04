@@ -1,0 +1,6 @@
+Flask>=3.0
+imutils>=0.5.4
+opencv-python>=4.8
+Pillow>=10
+scikit-image>=0.22
+streamlit>=1.57
